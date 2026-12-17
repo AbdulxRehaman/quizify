@@ -8,7 +8,6 @@ import QuizAttempt from '../models/QuizAttempt.js';
 export const submitQuizAttempt = async (req, res, next) => {
   try {
     const { quizId, answers = [], timeTaken = 0 } = req.body;
-
     if (!quizId) {
       res.status(400);
       throw new Error('Quiz ID is required');
