@@ -1,0 +1,14 @@
+{
+  "name": "quizify-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quizify — Full-Stack Real-Time Quiz & Assessment MERN Application",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js --dev",
+    "build": "npm --prefix client run build",
+    "server": "npm --prefix server run start",
+    "client": "npm --prefix client run dev"
+  }
+}
